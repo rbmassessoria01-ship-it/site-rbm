@@ -213,6 +213,15 @@ legend{font-weight:600;font-size:15px;padding:0;margin-bottom:12px}
 .clink{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid #26364D;color:#fff;text-decoration:none}
 .clink small{display:block;font-size:14px;color:var(--sky)}
 .clink strong{font-family:Manrope;font-weight:700;font-size:clamp(18px,2.2vw,22px);overflow-wrap:anywhere}
+.clink{transition:transform .25s ease,border-color .25s ease,color .25s ease}
+.clink>span:last-child{display:inline-block;transition:transform .25s ease}
+.clink strong{transition:color .25s ease,text-shadow .25s ease}
+.clink:hover{transform:translateY(-3px);border-bottom-color:#8E99A8}
+.clink:hover strong{text-shadow:0 0 14px rgba(220,226,234,.5)}
+.clink:hover>span:last-child{transform:translateX(6px)}
+.clink:focus-visible{outline:2px solid #8E99A8;outline-offset:4px;border-radius:6px}
+.foot a[href="#duvidas"],.foot a[href="#privacidade"],.priv summary{display:inline-block;transition:transform .25s ease,color .25s ease,text-shadow .25s ease}
+.foot a[href="#duvidas"]:hover,.foot a[href="#privacidade"]:hover,.priv summary:hover{transform:translateY(-2px);color:#fff!important;text-shadow:0 0 12px rgba(220,226,234,.5)}
 .foot{border-top:1px solid #26364D}
 .foot div{max-width:1200px;margin:0 auto;padding:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:14px;color:var(--sky)}
 .menu-btn{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--navy);align-items:center;justify-content:center;cursor:pointer}
